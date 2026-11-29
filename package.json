@@ -1,0 +1,13 @@
+{
+  "name": "mitochondria-reefer-gen",
+  "version": "1.0.0",
+  "description": "ReeferGuard: simulated refrigerated-truck telemetry generator for Condense",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  }
+}
